@@ -1,0 +1,9 @@
+product_id,product_name,category,price
+201,Laptop,Electronics,65000
+202,Smartphone,Electronics,30000
+203,Headphones,Electronics,2500
+204,Office Chair,Furniture,7000
+205,Desk,Furniture,12000
+206,Keyboard,Electronics,1500
+207,Mouse,Electronics,800
+208,Monitor,Electronics,18000
